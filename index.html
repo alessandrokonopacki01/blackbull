@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Black Bull | Espetinhos e Assados</title>
+
+    <meta name="description"
+          content="Conheça o cardápio da Black Bull Espetinhos e Assados e solicite sua reserva.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/logo.png">
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <a href="#inicio" class="marca">
+            <img src="img/logo.png" alt="Black Bull">
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#localizacao">Localização</a>
+        </nav>
+
+        <a href="#reservas" class="botao">
+            Reservar mesa
+        </a>
+
+    </header>
+
+    <!-- PÁGINA INICIAL -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-conteudo">
+
+            <span class="subtitulo">
+                BLACK BULL ESPETINHOS E ASSADOS
+            </span>
+
+            <h1>
+                O melhor espeto<br>
+                <em>da cidade.</em>
+            </h1>
+
+            <p>
+                Boa comida, brasa acesa e momentos especiais.
+                Venha viver essa experiência.
+            </p>
+
+            <div class="hero-botoes">
+
+                <a href="#cardapio" class="botao">
+                    Conhecer cardápio
+                </a>
+
+                <a href="#reservas" class="botao-contorno">
+                    Reservar mesa
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HORÁRIO DE FUNCIONAMENTO -->
+
+    <section class="informacoes">
+
+        <div>
+            <h3>Horário de funcionamento</h3>
+            <p>Segunda a sexta, das 18h às 23h</p>
+        </div>
+
+        <div>
+            <h3>Onde estamos</h3>
+            <p>Pastor Gregório Szeremeta Filho, 437</p>
+        </div>
+
+        <div>
+            <h3>Fale conosco</h3>
+
+            <a href="https://wa.me/message/25URAMMFGWCNH1"
+               target="_blank" rel="noopener noreferrer">
+                WhatsApp
+            </a>
+        </div>
+
+    </section>
+
+    <!-- CARDÁPIO -->
+
+    <section class="secao" id="cardapio">
+
+        <div class="titulo-secao">
+
+            <span class="subtitulo">DIRETO DA BRASA</span>
+
+            <h2>Nosso cardápio</h2>
+
+            <p>Escolha sua categoria favorita.</p>
+
+        </div>
+
+        <div class="categorias">
+
+            <button class="categoria ativa" data-categoria="todos">
+                Todos
+            </button>
+
+            <button class="categoria" data-categoria="espetinhos">
+                Espetinhos
+            </button>
+
+            <button class="categoria" data-categoria="porcoes">
+                Porções
+            </button>
+
+            <button class="categoria" data-categoria="bebidas">
+                Bebidas
+            </button>
+
+            <button class="categoria" data-categoria="combos">
+                Combos
+            </button>
+
+        </div>
+
+        <p class="aviso">
+            Cardápio demonstrativo. Produtos e preços sujeitos à confirmação.
+        </p>
+
+        <div id="listaCardapio" class="cardapio-grid"></div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="secao secao-escura" id="galeria">
+
+        <div class="titulo-secao">
+
+            <span class="subtitulo">CONHEÇA NOSSO ESPAÇO</span>
+
+            <h2>Experiência Black Bull</h2>
+
+        </div>
+
+        <div class="galeria">
+
+            <img src="img/estabelecimento.jpg"
+                 alt="Fachada da Black Bull" loading="lazy">
+
+            <img src="img/ambiente.jpg"
+                 alt="Ambiente da espetaria" loading="lazy">
+
+            <img src="img/espetinhos.jpg"
+                 alt="Espetinhos Black Bull" loading="lazy">
+
+        </div>
+
+        <div class="centralizar">
+
+            <a class="botao-contorno"
+               href="https://www.instagram.com/blackbull.espetaria/"
+               target="_blank" rel="noopener noreferrer">
+
+                Acompanhe nosso Instagram
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RESERVAS -->
+
+    <section class="secao" id="reservas">
+
+        <div class="reserva-container">
+
+            <div class="reserva-texto">
+
+                <span class="subtitulo">
+                    SUA MESA NA BLACK BULL
+                </span>
+
+                <h2>Reserve seu momento.</h2>
+
+                <p>
+                    Reúna seus amigos e sua família.
+                    Solicite sua reserva e venha aproveitar uma
+                    noite especial com a gente.
+                </p>
+
+                <p>
+                    Segunda a sexta-feira<br>
+                    Das 18h às 23h
+                </p>
+
+            </div>
+
+            <form id="formReserva" class="form-reserva">
+
+                <h3>Solicitar reserva</h3>
+
+                <label for="nome">Seu nome</label>
+
+                <input type="text" id="nome"
+                       autocomplete="name"
+                       placeholder="Nome completo" required>
+
+                <label for="telefone">WhatsApp</label>
+
+                <input type="tel" id="telefone"
+                       autocomplete="tel"
+                       placeholder="(42) 99999-9999" required>
+
+                <div class="form-linha">
+
+                    <div>
+                        <label for="data">Data</label>
+                        <input type="date" id="data" required>
+                    </div>
+
+                    <div>
+                        <label for="horario">Horário</label>
+                        <select id="horario" required>
+                            <option value="">Selecione</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <label for="pessoas">Quantidade de pessoas</label>
+
+                <input type="number" id="pessoas"
+                       min="1" max="50" value="2" required>
+
+                <label for="observacoes">Observações</label>
+
+                <textarea id="observacoes"
+                          placeholder="Aniversário, comemoração..."
+                          rows="3"></textarea>
+
+                <button type="submit" class="botao botao-grande">
+                    Solicitar reserva
+                </button>
+
+                <p class="aviso">
+                    A reserva depende da confirmação da equipe.
+                </p>
+
+                <p id="statusReserva" role="status"></p>
+
+                <div id="resumoReserva" hidden>
+
+                    <label for="mensagemReserva">
+                        Sua solicitação
+                    </label>
+
+                    <textarea id="mensagemReserva"
+                              rows="7" readonly></textarea>
+
+                    <button type="button"
+                            id="copiarReserva"
+                            class="botao-contorno">
+                        Copiar mensagem
+                    </button>
+
+                    <a href="https://wa.me/message/25URAMMFGWCNH1"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="botao botao-grande">
+
+                        Enviar pelo WhatsApp
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+
+    <section class="secao secao-escura" id="localizacao">
+
+        <div class="titulo-secao">
+
+            <span class="subtitulo">VENHA NOS VISITAR</span>
+
+            <h2>Onde estamos</h2>
+
+            <p>Pastor Gregório Szeremeta Filho, 437</p>
+
+        </div>
+
+        <iframe
+            class="mapa"
+            title="Localização da Black Bull"
+            src="https://maps.google.com/maps?q=Black%20Bull%20Espetinhos%20Reserva%20PR&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+        <div class="centralizar">
+
+            <a class="botao"
+               href="https://www.google.com/maps/search/?api=1&query=Black+Bull+Espetinhos+Reserva+PR"
+               target="_blank" rel="noopener noreferrer">
+
+                Abrir localização
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <img src="img/logo.png" alt="Black Bull">
+
+        <div class="redes-sociais">
+
+            <a href="https://www.instagram.com/blackbull.espetaria/"
+               target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a href="https://wa.me/message/25URAMMFGWCNH1"
+               target="_blank" rel="noopener noreferrer">
+                WhatsApp
+            </a>
+
+        </div>
+
+        <p>© 2026 Black Bull Espetinhos e Assados.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

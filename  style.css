@@ -1,0 +1,554 @@
+:root {
+    --fundo: #0e0d0c;
+    --superficie: #181614;
+    --cobre: #c88a45;
+    --cobre-claro: #e6b77e;
+    --texto: #f5f0e8;
+    --texto-secundario: #b4ada4;
+    --borda: #39312a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1, h2 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--cobre-claro);
+    outline-offset: 4px;
+}
+
+/* CABEÇALHO */
+
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 6%;
+    background: #090909;
+    border-bottom: 1px solid var(--borda);
+}
+
+.marca img {
+    display: block;
+    width: 125px;
+    height: 85px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--texto-secundario);
+    transition: color .2s;
+}
+
+nav a:hover {
+    color: var(--cobre-claro);
+}
+
+/* BOTÕES */
+
+.botao,
+.botao-contorno {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    transition: .25s;
+}
+
+.botao {
+    background: var(--cobre);
+    border: 1px solid var(--cobre);
+    color: #120e0a;
+}
+
+.botao:hover {
+    background: var(--cobre-claro);
+    border-color: var(--cobre-claro);
+}
+
+.botao-contorno {
+    background: transparent;
+    border: 1px solid var(--cobre);
+    color: var(--cobre-claro);
+}
+
+.botao-contorno:hover {
+    background: var(--cobre);
+    color: #120e0a;
+}
+
+.botao-grande {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* PÁGINA PRINCIPAL */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 90px 8%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 7, 6, .97),
+            rgba(8, 7, 6, .72),
+            rgba(8, 7, 6, .15)
+        ),
+        url("img/churrasqueira.jpg") center / cover;
+
+    border-bottom: 1px solid var(--borda);
+}
+
+.hero-conteudo {
+    max-width: 720px;
+}
+
+.subtitulo {
+    display: inline-block;
+    color: var(--cobre-claro);
+    font-weight: bold;
+    font-size: .8rem;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 7vw, 5.8rem);
+    font-weight: normal;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.hero h1 em {
+    color: var(--cobre);
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: var(--texto-secundario);
+    max-width: 540px;
+    margin-bottom: 30px;
+}
+
+.hero-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #15120f;
+    padding: 28px 7%;
+    gap: 25px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.informacoes > div {
+    padding: 10px;
+    text-align: center;
+}
+
+.informacoes h3 {
+    font-size: 1rem;
+    color: var(--cobre-claro);
+    margin-bottom: 8px;
+}
+
+.informacoes p {
+    color: var(--texto-secundario);
+}
+
+/* SEÇÕES */
+
+.secao {
+    padding: 85px 7%;
+}
+
+.secao-escura {
+    background: #151310;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-secao h2,
+.reserva-texto h2 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+
+.titulo-secao p {
+    color: var(--texto-secundario);
+}
+
+.centralizar {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.aviso {
+    font-size: .85rem;
+    color: var(--texto-secundario);
+    text-align: center;
+    margin: 14px 0;
+}
+
+/* CARDÁPIO */
+
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.categoria {
+    padding: 11px 20px;
+    border: 1px solid var(--borda);
+    background: transparent;
+    border-radius: 4px;
+    color: var(--texto);
+}
+
+.categoria.ativa,
+.categoria:hover {
+    background: var(--cobre);
+    color: #140e09;
+    border-color: var(--cobre);
+}
+
+.cardapio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.produto {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-left: 3px solid var(--cobre);
+    padding: 24px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.produto h3 {
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.produto p {
+    font-size: .95rem;
+    color: var(--texto-secundario);
+}
+
+.preco {
+    color: var(--cobre-claro);
+    font-size: 1.2rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* GALERIA */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid var(--borda);
+}
+
+/* RESERVAS */
+
+.reserva-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: center;
+}
+
+.reserva-texto p {
+    color: var(--texto-secundario);
+    margin-bottom: 20px;
+}
+
+.form-reserva {
+    background: var(--superficie);
+    padding: 30px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+}
+
+.form-reserva h3 {
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: normal;
+    color: var(--cobre-claro);
+    margin-bottom: 25px;
+}
+
+.form-reserva label {
+    display: block;
+    margin: 15px 0 6px;
+    font-size: .9rem;
+}
+
+.form-reserva input,
+.form-reserva select,
+.form-reserva textarea {
+    width: 100%;
+    padding: 12px;
+    background: #0e0d0c;
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 4px;
+    color-scheme: dark;
+}
+
+.form-reserva textarea {
+    resize: vertical;
+}
+
+.form-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-linha > div {
+    min-width: 0;
+}
+
+#statusReserva {
+    color: var(--cobre-claro);
+    font-size: .9rem;
+}
+
+#resumoReserva {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--borda);
+}
+
+#copiarReserva {
+    margin-top: 10px;
+    width: 100%;
+}
+
+/* MAPA */
+
+.mapa {
+    display: block;
+    width: 100%;
+    height: 360px;
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #080808;
+    border-top: 1px solid var(--borda);
+}
+
+footer img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+footer p {
+    color: var(--texto-secundario);
+    font-size: .9rem;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.redes-sociais a:hover {
+    color: var(--cobre);
+}
+
+/* CELULARES */
+
+@media (max-width: 800px) {
+
+    .topo {
+        flex-wrap: wrap;
+        padding: 8px 5%;
+        gap: 10px;
+    }
+
+    .marca img {
+        width: 95px;
+        height: 65px;
+    }
+
+    .topo .botao {
+        font-size: .85rem;
+        padding: 10px 14px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+        font-size: .85rem;
+        padding-bottom: 8px;
+    }
+
+    .hero {
+        min-height: 580px;
+        padding: 65px 6%;
+        background:
+            linear-gradient(
+                rgba(8, 7, 6, .48),
+                rgba(8, 7, 6, .90)
+            ),
+            url("img/churrasqueira.jpg") center / cover;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .informacoes,
+    .cardapio-grid,
+    .reserva-container {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .galeria img {
+        height: 220px;
+    }
+
+    .secao {
+        padding: 55px 5%;
+    }
+
+    .reserva-container {
+        gap: 25px;
+    }
+
+    .form-reserva {
+        padding: 22px;
+    }
+
+    .produto {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-botoes a {
+        width: 100%;
+    }
+
+    .form-linha {
+        grid-template-columns: 1fr;
+    }
+
+}
