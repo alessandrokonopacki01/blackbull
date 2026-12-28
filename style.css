@@ -498,7 +498,7 @@ footer p {
                 rgba(8, 7, 6, .48),
                 rgba(8, 7, 6, .90)
             ),
-            url("img/churrasqueira.jpg") center / cover;
+            url("img/churrasqueira.png") center / cover;
     }
 
     .hero h1 {
