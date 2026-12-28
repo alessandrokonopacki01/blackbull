@@ -167,7 +167,7 @@ campoData.addEventListener("change", function () {
 
 // Horários disponíveis para solicitar reservas
 
-for (let hora = 18; hora <= 22; hora++) {
+for (let hora = 18; hora <= 21; hora++) {
 
     for (let minuto of ["00", "30"]) {
 
